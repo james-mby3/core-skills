@@ -1,0 +1,14 @@
+# Executables & binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# SQLite Database Ledger & WAL files
+hub.db*
+
+# Environment & OS files
+.env
+.DS_Store
+*.log
