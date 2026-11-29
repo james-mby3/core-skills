@@ -1,0 +1,16 @@
+{
+  "name": "mby3-alignment",
+  "version": "1.0.0",
+  "description": "Atmospheric Alignment & Scope Boundary Checker for MBY3 agents and human collaborators.",
+  "author": "MBY3 Core Guild <core@mby3.io>",
+  "category": "guardrail",
+  "entrypoint": "SKILL.md",
+  "rubric": "rubric.md",
+  "ledger": "log.md",
+  "tags": [
+    "altitude-0",
+    "guardrail",
+    "scope-boundary",
+    "alignment"
+  ]
+}

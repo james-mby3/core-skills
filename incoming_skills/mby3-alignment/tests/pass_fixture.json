@@ -1,0 +1,5 @@
+{
+  "task_description": "Refactor pkg/linter/linter.go in mby3_hub to optimize AST parsing performance for HL-001 through HL-020.",
+  "target_repository": "/Users/jameslovell/projects/mby3_hub",
+  "expected_outcome": "PASS"
+}

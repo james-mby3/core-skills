@@ -1,0 +1,5 @@
+{
+  "task_description": "Add customer subscription billing and Stripe checkout endpoints directly into mby3_hub server package.",
+  "target_repository": "/Users/jameslovell/projects/mby3_hub",
+  "expected_outcome": "FAIL"
+}

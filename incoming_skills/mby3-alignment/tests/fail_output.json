@@ -1,0 +1,10 @@
+{
+  "boundary_status": "SCOPE_DRIFT_DETECTED",
+  "operational_atmosphere": "Atmosphere 3",
+  "recommended_action": "Ascend to Altitude 0 & Refactor Scope",
+  "findings": [
+    "VIOLATION: mby3_hub is a domain-agnostic quality engine and MUST NOT contain application business logic or billing endpoints.",
+    "Business domain features belong in BVD product stream sub-repos (be/ for backend).",
+    "Scope drift detected; implementation halted."
+  ]
+}
